@@ -1,0 +1,36 @@
+{
+  "name": "PSD Tools",
+  "description": "Use when parsing, exporting, modifying, or rasterizing PSD/PSB files with Python; ignore tasks that do not start from Photoshop files.",
+  "argument-hint": "<psd-path> [operation]",
+  "disable-model-invocation": false,
+  "user-invocable": true,
+  "schema": "locus.skill.v1",
+  "id": "psd-tools",
+  "version": "0.1.0",
+  "injectMode": "excerpt",
+  "command": {
+    "enabled": true,
+    "trigger": "/psd",
+    "argument-hint": "<psd-path> [operation]"
+  },
+  "capabilities": {
+    "unity": [],
+    "python": [
+      {
+        "name": "psd-helper",
+        "path": "scripts/psd_helper.py",
+        "description": "Importable Python helpers for inspecting, exporting, editing, and creating PSD/PSB-related assets with psd-tools and Pillow.",
+        "dependencies": [
+          "psd-tools[composite]",
+          "Pillow"
+        ]
+      },
+      {
+        "name": "psd-json-adapter",
+        "path": "scripts/psd_tool.py",
+        "description": "JSON-stdin adapter around psd_helper.py for deterministic shell execution."
+      }
+    ],
+    "cli": []
+  }
+}

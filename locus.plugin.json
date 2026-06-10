@@ -1,0 +1,23 @@
+{
+  "compatibility": {
+    "projectIndependent": true
+  },
+  "components": {
+    "agents": [],
+    "rules": [],
+    "skills": [
+      {
+        "id": "psd-tools",
+        "path": "skills/psd-tools"
+      }
+    ],
+    "views": []
+  },
+  "dependencies": {
+    "project": []
+  },
+  "id": "psd-tools",
+  "name": "PSD Tools",
+  "schemaVersion": 1,
+  "version": "0.1.0"
+}
